@@ -1,0 +1,61 @@
+Dataset Links: 	
+	1. https://data.mendeley.com/datasets/72ptz43s9v/1
+	2. https://data.mendeley.com/datasets/c2gw7fy2j4/3
+
+Notebook:
+---------
+
+1. Importing the packages
+2. Exploring the dataset
+	1.Phishing Websites Dataset
+	2.Web page phishing detection
+3. Preprocessing
+	- Remove Null values
+	- Remove Duplicates
+4. Data visulization	
+	- Correlation Matrix
+	- Sample outcome
+6. Feature Selection
+	- mutual_info, 
+	- chi2
+	- Permutaion importance FNN
+	- Permutaion importance DNN
+	- Permutaion importance TabNet
+	- Permutaion importance Wide and Deep
+7. Ranking of Permutaion importance top 20 features
+8. Input feature stored in X, ouput feature column stored in y
+9. Train-Test split
+10. Build the Models
+	- CNN
+	- DNN
+	- Wide and Deep
+	- TabNet
+	- Inception
+	- Hybrid Model(FNN + DNN + TabNet)
+	- Voting classifier(RF + Bagging with DT)
+11. Visualize the Confusion matrix and roc curve for each models
+12. Comparing the models with accuracy, precision, recall, f1 score
+13. Comparison Graphs are generated with scores of all models.
+14. Save the best trained model
+15. XAI used to explain feature dependency
+	- LIME
+	- SHAP
+
+FrontEnd 
+-------- 
+1. Frontend is developed with help of Flask Framework, along with Registration and Login setup with support of Sqlite DB 
+2. For the frontend we used the data for prediction 
+3. User gives input as urls links
+4. The given input is preprocessed for prediction 
+5. Trained model is used for prediction 
+6. Final outcome is displayed through frontend
+
+Extension:
+-----------
+In the base paper, the authors used FNN, DNN, Wide & Deep, and TabNet models to predict whether URLs are phishing or not.
+
+As an extension, we introduced additional models, including Inception and a Hybrid model combining FNN, DNN, and TabNet, to improve performance and robustness. 
+
+To address data imbalance, SMOTEENN was applied, and a Voting Classifier combining Random Forest and Bagging with Decision Trees was implemented.
+
+The extended model achieved 98.7% accuracy on Dataset1 and 98.5% on Dataset2. Additionally, XAI techniques (LIME and SHAP) were used to interpret feature contributions and enhance model transparency.

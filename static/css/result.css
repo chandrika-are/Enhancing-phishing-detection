@@ -1,0 +1,54 @@
+.result-container {
+    background: #23272f;
+    border-radius: 18px;
+    box-shadow: 0 8px 32px rgba(0,0,0,0.45);
+    padding: 48px 36px 36px 36px;
+    width: 100%;
+    max-width: 480px;
+    margin: 60px auto 0 auto;
+    text-align: center;
+}
+.result-icon {
+    font-size: 4em;
+    margin-bottom: 0.3em;
+    text-shadow: 0 0 18px #43a04799;
+    animation: result-glow 1.2s infinite alternate;
+}
+@keyframes result-glow {
+    0% { text-shadow: 0 0 8px #43a04799; }
+    100% { text-shadow: 0 0 24px #43a047cc, 0 0 8px #43a04799; }
+}
+.result-title {
+    font-size: 2.2em;
+    font-weight: bold;
+    margin-bottom: 18px;
+    letter-spacing: 1px;
+}
+.result-message {
+    color: #fff;
+    font-size: 1.2em;
+    margin-bottom: 28px;
+}
+.btn-result {
+    padding: 12px 32px;
+    background: linear-gradient(90deg, #ff1744 60%, #43a047 100%);
+    color: #fff;
+    border: none;
+    border-radius: 6px;
+    font-size: 1.1em;
+    font-weight: bold;
+    cursor: pointer;
+    text-decoration: none;
+    transition: background 0.2s;
+    margin: 0 10px;
+    display: inline-block;
+}
+.btn-result:hover {
+    background: linear-gradient(90deg, #43a047 0%, #ff1744 100%);
+}
+.button-container {
+    display: flex;
+    justify-content: center;
+    gap: 16px;
+    margin-top: 24px;
+} 
